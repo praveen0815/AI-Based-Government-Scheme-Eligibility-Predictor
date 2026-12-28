@@ -38,7 +38,6 @@ Government welfare schemes often have different eligibility requirements related
 
 * Age
 * Income
-* Caste/category
 * Occupation
 * Education
 * Land ownership
